@@ -1,0 +1,45 @@
+{
+    "version": 1,
+    "brief": {
+        "dimensionality": [
+            "3d"
+        ],
+        "mood": [
+            "clean",
+            "technical"
+        ],
+        "tone": [
+            "light"
+        ],
+        "motionEnergy": [
+            "cinematic scroll, calm type"
+        ],
+        "density": [
+            "balanced"
+        ]
+    },
+    "styleId": null,
+    "tokens": {
+        "bg": "#faf9f7",
+        "card": "#ffffff",
+        "ink": "#151515",
+        "ink-2": "#3b3a37",
+        "mute": "#64625b",
+        "faint": "#737069",
+        "line": "rgba(21, 21, 21, 0.1)",
+        "accent": "#2457d6",
+        "font-display": "'Space Grotesk', system-ui, sans-serif",
+        "font-body": "'Inter', system-ui, sans-serif",
+        "ease": "cubic-bezier(0.16, 1, 0.3, 1)"
+    },
+    "activeTemplateId": null,
+    "placed": [
+        {
+            "sectionId": "hero",
+            "slot": 0,
+            "composition": "own: name and roles beside a contained live scene",
+            "sceneId": "particle-forms:attractor"
+        }
+    ],
+    "notes": "Rebuilt 27 November 2026 as 'Portfolio with a twist' (designed in Claude Design first): a light, readable portfolio led by his roles. The only GetLayers piece kept is the Particle Forms engine (src/field/), now live inside the hero's tile instead of behind the whole page; its six forms can be stepped through with 'Next shape'. Northwall and the Archivo and Martian Mono type are gone."
+}

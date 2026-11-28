@@ -9,12 +9,8 @@
 # testing
 /coverage
 
-# next.js
-/.next/
+# the built site (published to gh-pages by the workflow)
 /out/
-
-# production
-/build
 
 # misc
 .DS_Store
@@ -33,4 +29,7 @@ yarn-error.log*
 
 # typescript
 *.tsbuildinfo
-next-env.d.ts
+
+# source screenshots (originals, not served)
+/assets-src/
+/.impeccable/

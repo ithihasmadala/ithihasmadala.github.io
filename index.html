@@ -1,0 +1,458 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+        <title>Ithihas Madala · CEO of Opus Aether Industries</title>
+        <meta
+            name="description"
+            content="Ithihas Madala, Bengaluru. Co-founder and CEO of Opus Aether Industries, a physical AI company. Before that, co-founder and CTO of Aether Wealth."
+        />
+        <meta name="theme-color" content="#faf9f7" />
+        <link rel="canonical" href="https://ithihasmadala.github.io/" />
+        <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+        <!--writing:start--><link rel="alternate" type="application/rss+xml" title="Ithihas Madala: writing" href="/feed.xml" /><!--writing:end-->
+        <meta property="og:type" content="website" />
+        <meta property="og:url" content="https://ithihasmadala.github.io/" />
+        <meta property="og:title" content="Ithihas Madala" />
+        <meta property="og:description" content="Co-founder and CEO of Opus Aether Industries, a physical AI company in Bengaluru. Before that, CTO of Aether Wealth." />
+        <meta property="og:image" content="https://ithihasmadala.github.io/og.png" />
+        <meta name="twitter:card" content="summary_large_image" />
+        <meta name="twitter:creator" content="@{{x}}" />
+        <link rel="preload" href="/fonts/inter-var.woff2" as="font" type="font/woff2" crossorigin />
+        <link rel="preload" href="/fonts/space-grotesk-var.woff2" as="font" type="font/woff2" crossorigin />
+        <!-- linked here, not imported from main.ts, so the first paint is already styled -->
+        <link rel="stylesheet" href="/src/style.css" />
+        <script>
+            // before the first paint: the theme (saved choice, else the system's), and whether to animate
+            ;(function () {
+                var d = document.documentElement
+                var t
+                d.classList.add('js')
+                try {
+                    t = localStorage.getItem('theme')
+                } catch (e) {}
+                if (t !== 'light' && t !== 'dark') t = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'
+                d.dataset.theme = t
+                var m = document.querySelector('meta[name="theme-color"]')
+                if (m) m.setAttribute('content', t === 'dark' ? '#0f0f0e' : '#faf9f7')
+                if (!matchMedia('(prefers-reduced-motion: reduce)').matches) d.classList.add('motion', 'loading')
+            })()
+        </script>
+        <script type="application/ld+json">
+            {
+                "@context": "https://schema.org",
+                "@type": "Person",
+                "name": "Ithihas Madala",
+                "url": "https://ithihasmadala.github.io/",
+                "image": "https://ithihasmadala.github.io/img/portrait-400.webp",
+                "jobTitle": "Co-founder and CEO",
+                "worksFor": {"@type": "Organization", "name": "Opus Aether Industries", "url": "https://opusaether.com"},
+                "alumniOf": {"@type": "CollegeOrUniversity", "name": "BITS Pilani, K K Birla Goa Campus"},
+                "address": {"@type": "PostalAddress", "addressLocality": "Bengaluru", "addressCountry": "IN"},
+                "sameAs": [{{same_as}}]
+            }
+        </script>
+    </head>
+    <body>
+        <svg width="0" height="0" style="position: absolute" aria-hidden="true">
+            <symbol id="i-x" viewBox="0 0 24 24"><path fill="currentColor" d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" /></symbol>
+            <symbol id="i-ig" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.8" /><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.8" /><circle cx="17.3" cy="6.7" r="1.1" fill="currentColor" /></symbol>
+            <symbol id="i-in" viewBox="0 0 24 24"><path fill="currentColor" d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45z" /></symbol>
+            <symbol id="i-gh" viewBox="0 0 24 24"><path fill="currentColor" d="M12 .5C5.65.5.5 5.65.5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.37-3.87-1.37-.53-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.71 1.26 3.37.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.42-2.69 5.39-5.25 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z" /></symbol>
+            <symbol id="i-bag" viewBox="0 0 24 24"><rect x="3.5" y="6" width="17" height="13" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.8" /><path d="M9 6V4.5h6V6" fill="none" stroke="currentColor" stroke-width="1.8" /></symbol>
+            <symbol id="i-moon" viewBox="0 0 24 24"><path d="M20.4 14.6A8.6 8.6 0 0 1 9.4 3.6a8.6 8.6 0 1 0 11 11z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" /></symbol>
+            <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.8" /><path d="M12 2.6v2.2M12 19.2v2.2M2.6 12h2.2M19.2 12h2.2M5.4 5.4 7 7M17 17l1.6 1.6M5.4 18.6 7 17M17 7l1.6-1.6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" /></symbol>
+        </svg>
+        <div class="loader" id="loader" aria-hidden="true">
+            <p class="ld-name"><span>Ithihas Madala</span></p>
+            <p class="ld-n"><span id="ld-n">0</span></p>
+            <i class="ld-bar" id="ld-bar"></i>
+        </div>
+        <a class="skip" href="#main">Skip to the page</a>
+
+        <header class="top" id="header">
+            <div class="wrap top-in">
+                <a class="me" href="#top"><img src="/img/portrait-96.webp" alt="" width="30" height="30" />Ithihas Madala</a>
+                <nav class="nav" aria-label="Sections">
+                    <a href="#now">Opus Aether</a>
+                    <a href="#before">Aether Wealth</a>
+                    <a href="#projects">Projects</a>
+                    <!--writing:start--><a href="#writing">Writing</a><!--writing:end-->
+                    <a href="#journey">Journey</a>
+                </nav>
+                <div class="icons">
+                    <a class="ic" href="https://x.com/{{x}}" rel="me"><svg width="15" height="15" aria-hidden="true"><use href="#i-x" /></svg><span class="sr">X</span></a>
+                    <!--ig:start--><a class="ic" href="https://www.instagram.com/{{ig}}/" rel="me"><svg width="16" height="16" aria-hidden="true"><use href="#i-ig" /></svg><span class="sr">Instagram</span></a><!--ig:end-->
+                    <a class="ic" href="https://www.linkedin.com/in/ithihasmadala" rel="me"><svg width="15" height="15" aria-hidden="true"><use href="#i-in" /></svg><span class="sr">LinkedIn</span></a>
+                    <a class="ic" href="https://github.com/ithihasmadala" rel="me"><svg width="16" height="16" aria-hidden="true"><use href="#i-gh" /></svg><span class="sr">GitHub</span></a>
+                    <button class="ic theme" id="theme" type="button" aria-pressed="false">
+                        <svg class="moon" width="16" height="16" aria-hidden="true"><use href="#i-moon" /></svg>
+                        <svg class="sun" width="17" height="17" aria-hidden="true"><use href="#i-sun" /></svg>
+                        <span class="sr">Dark mode</span>
+                    </button>
+                </div>
+            </div>
+            <div class="progress" aria-hidden="true"><i></i></div>
+        </header>
+
+        <main id="main">
+            <section class="hero" id="top">
+                <div class="wrap hero-in">
+                    <div class="hero-copy">
+                        <p class="status intro"><i class="dot"></i>Now: CEO of Opus Aether Industries</p>
+                        <h1 class="h1 intro" id="name">Ithihas Madala</h1>
+                        <p class="lead intro">
+                            I run Opus Aether Industries, a physical AI company in Bengaluru, with my three co‑founders. Our AI designs real parts and we 3D print them. Next, we're
+                            building the robots that will run the printers.
+                        </p>
+                        <p class="lead2 intro">
+                            Before this I was CTO of Aether Wealth. I also spent almost four years as an engineer at Playment, and three and a half years on a Mars rover team at BITS
+                            Pilani. I've started posting what we build, as we build it.
+                        </p>
+                        <div class="acts intro">
+                            <a class="btn dark" href="https://x.com/{{x}}" rel="me"><svg width="14" height="14" aria-hidden="true"><use href="#i-x" /></svg>Follow on X</a>
+                            <!--ig:start--><a class="btn" href="https://www.instagram.com/{{ig}}/" rel="me">Instagram</a><!--ig:end-->
+                            <a class="btn" href="https://www.linkedin.com/in/ithihasmadala" rel="me">LinkedIn</a>
+                        </div>
+                        <p class="where intro">Bengaluru · <time id="clock">IST</time></p>
+                    </div>
+                    <div class="hero-art intro">
+                        <div class="orb" id="orb">
+                            <img
+                                src="/img/shape-1600.webp"
+                                srcset="/img/shape-800.webp 800w, /img/shape-1600.webp 1600w"
+                                sizes="(max-width: 760px) 100vw, 480px"
+                                width="1600"
+                                height="1000"
+                                alt=""
+                                fetchpriority="high"
+                            />
+                            <canvas id="shape" aria-hidden="true"></canvas>
+                        </div>
+                        <div class="orb-cap">
+                            <span id="shape-cap">A particle shape made with Three.js</span>
+                            <button class="next-shape" id="next-shape" type="button" hidden>Next shape <span aria-hidden="true">→</span></button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="sec" id="now" aria-labelledby="now-h">
+                <div class="wrap">
+                    <p class="eyebrow rv">Now <span>· Co-founder and CEO, since April 2026</span></p>
+                    <h2 class="h2 split" id="now-h">CEO of Opus Aether Industries</h2>
+                    <p class="sub rv">A physical AI company. Our AI designs real parts and we 3D print them for businesses. The robots that will run the printers are in development.</p>
+                    <figure class="gal" data-gallery>
+                        <div class="win">
+                            <div class="bar"><span class="lights"><i></i><i></i><i></i></span><span class="url">opusaether.com</span><span></span></div>
+                            <div class="frame">
+                                <div class="zoom">
+                                    <img
+                                        class="shot"
+                                        src="/img/opusaether-1600.webp"
+                                        srcset="/img/opusaether-800.webp 800w, /img/opusaether-1600.webp 1600w"
+                                        sizes="(max-width: 760px) 100vw, 1064px"
+                                        width="1600"
+                                        height="962"
+                                        alt="The opusaether.com home page"
+                                        loading="lazy"
+                                    />
+                                </div>
+                            </div>
+                        </div>
+                        <figcaption class="gcap">
+                            <div class="thumbs" role="group" aria-label="Screens from opusaether.com">
+                                <button class="th" type="button" aria-pressed="true" data-img="opusaether" data-alt="The opusaether.com home page">
+                                    <img src="/img/opusaether-800.webp" alt="" width="800" height="481" loading="lazy" /><span class="sr">The home page</span>
+                                </button>
+                                <button class="th" type="button" aria-pressed="false" data-img="opusaether-design" data-alt="How our AI takes a part from a few lines of description to a 3D design and a quote">
+                                    <img src="/img/opusaether-design-800.webp" alt="" width="800" height="481" loading="lazy" /><span class="sr">Our AI designing a part</span>
+                                </button>
+                                <button class="th" type="button" aria-pressed="false" data-img="opusaether-robots" data-alt="Concept sketch of the robot that will run our printers, in development">
+                                    <img src="/img/opusaether-robots-800.webp" alt="" width="800" height="481" loading="lazy" /><span class="sr">The robot sketch</span>
+                                </button>
+                            </div>
+                            <span class="ctext" aria-live="polite">The opusaether.com home page</span>
+                            <span class="gctl"
+                                ><button class="arr" type="button" data-step="-1" aria-label="Previous screen">←</button><span class="count">1 / 3</span
+                                ><button class="arr" type="button" data-step="1" aria-label="Next screen">→</button></span
+                            >
+                        </figcaption>
+                    </figure>
+                    <div class="cols">
+                        <div class="col"><h3>What I do</h3><p>I lead the company with my three co‑founders and look after our customers, sales and partners. I also built our site, opusaether.com.</p></div>
+                        <div class="col"><h3>How it started</h3><p>A small venture studio in December 2025. We went full-time in April 2026 and merged with Garudron AI, a robotics company, in October.</p></div>
+                        <div class="col"><h3>How it's going</h3><p>Businesses have paid us to design and print their parts since August 2026.</p></div>
+                    </div>
+                    <div class="proof"><span class="rv">One early order</span><p class="fill">A factory model in 5 days, where others had quoted 3 weeks.</p></div>
+                    <p class="more rv">
+                        <a href="https://opusaether.com">opusaether.com <span aria-hidden="true">↗</span></a><a href="https://opusaether.com/about">Our story <span aria-hidden="true">↗</span></a>
+                    </p>
+                </div>
+            </section>
+
+            <section class="sec" id="before" aria-labelledby="before-h">
+                <div class="wrap">
+                    <p class="eyebrow rv">Before <span>· Co-founder and CTO, December 2025 to September 2026</span></p>
+                    <h2 class="h2 split" id="before-h">CTO of Aether Wealth</h2>
+                    <p class="sub rv">An AI platform for traders: live charts, alerts, a trading journal and an assistant you could ask about your own trades.</p>
+                    <figure class="gal" data-gallery>
+                        <div class="win">
+                            <div class="bar"><span class="lights"><i></i><i></i><i></i></span><span class="url">aetherwealth.ai</span><span></span></div>
+                            <div class="frame">
+                                <div class="zoom">
+                                    <img
+                                        class="shot"
+                                        src="/img/aetherwealth-1600.webp"
+                                        srcset="/img/aetherwealth-800.webp 800w, /img/aetherwealth-1600.webp 1600w"
+                                        sizes="(max-width: 760px) 100vw, 1064px"
+                                        width="1600"
+                                        height="962"
+                                        alt="Aether Wealth's home page, with the assistant explaining a run of losing trades"
+                                        loading="lazy"
+                                    />
+                                </div>
+                            </div>
+                        </div>
+                        <figcaption class="gcap">
+                            <div class="thumbs" role="group" aria-label="Screens from Aether Wealth">
+                                <button class="th" type="button" aria-pressed="true" data-img="aetherwealth" data-alt="Aether Wealth's home page, with the assistant explaining a run of losing trades">
+                                    <img src="/img/aetherwealth-800.webp" alt="" width="800" height="481" loading="lazy" /><span class="sr">The home page</span>
+                                </button>
+                                <button class="th" type="button" aria-pressed="false" data-img="aetherwealth-journal" data-alt="Aether Wealth's markets and trading journal">
+                                    <img src="/img/aetherwealth-journal-800.webp" alt="" width="800" height="481" loading="lazy" /><span class="sr">The trading journal</span>
+                                </button>
+                            </div>
+                            <span class="ctext" aria-live="polite">Aether Wealth's home page, with the assistant explaining a run of losing trades</span>
+                            <span class="gctl"
+                                ><button class="arr" type="button" data-step="-1" aria-label="Previous screen">←</button><span class="count">1 / 2</span
+                                ><button class="arr" type="button" data-step="1" aria-label="Next screen">→</button></span
+                            >
+                        </figcaption>
+                    </figure>
+                    <div class="cols">
+                        <div class="col"><h3>What I did</h3><p>I led the tech and built the early AI. We merged more than 800 pull requests, and open-sourced our Pine Script transpiler.</p></div>
+                        <div class="col"><h3>How it ended</h3><p>It didn't work as a business, so we closed it in September 2026. What we learned went straight into Opus Aether.</p></div>
+                        <div class="col"><h3>Built with</h3><p>Next.js, NestJS and tRPC, Postgres, Redis, and FastAPI with LangGraph on AWS Bedrock.</p></div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="sec" id="projects" aria-labelledby="projects-h">
+                <div class="wrap">
+                    <p class="eyebrow rv">Projects</p>
+                    <h2 class="h2 split" id="projects-h">Other things I've built</h2>
+                    <div class="grid">
+                        <a class="card s7 rise" href="https://legion.opusaether.com">
+                            <div class="win">
+                                <div class="bar"><span class="lights"><i></i><i></i><i></i></span><span class="url">legion.opusaether.com</span><span></span></div>
+                                <div class="frame">
+                                    <div class="zoom">
+                                        <img
+                                            class="shot"
+                                            src="/img/legion-1600.webp"
+                                            srcset="/img/legion-800.webp 800w, /img/legion-1600.webp 1600w"
+                                            sizes="(max-width: 760px) 100vw, 620px"
+                                            width="1600"
+                                            height="962"
+                                            alt="The Legion site"
+                                            loading="lazy"
+                                        />
+                                    </div>
+                                </div>
+                            </div>
+                            <div>
+                                <span class="tag">Open source · 65 releases</span>
+                                <h3>Legion <span class="go" aria-hidden="true">↗</span></h3>
+                                <p>How we build software at Opus Aether. It hands work to AI coding agents like Claude Code and Codex, runs each one in its own worktree and keeps the evidence of what they did.</p>
+                            </div>
+                        </a>
+                        <a class="card s5 rise" href="https://github.com/Opus-Aether-AI/pine-transpiler">
+                            <div class="repo">
+                                <div><span class="rp-name">Opus-Aether-AI / <b>pine-transpiler</b></span><p class="rp-desc">Transpile Pine Script v5/v6 to executable JavaScript with zero dependencies.</p></div>
+                                <div class="rp-flow"><span>Pine Script v5, v6</span><i aria-hidden="true">→</i><span>JavaScript</span></div>
+                                <div class="rp-meta"><span><i class="ts"></i>TypeScript</span><span>☆ 38</span><span>13 forks</span></div>
+                            </div>
+                            <div>
+                                <span class="tag">Open source · co-built</span>
+                                <h3>pine-transpiler <span class="go" aria-hidden="true">↗</span></h3>
+                                <p>It turns TradingView's Pine Script into JavaScript. We built it for Aether Wealth and kept it open.</p>
+                            </div>
+                        </a>
+                        <div class="card s12 rise">
+                            <div><span class="tag">Headless Shopify</span><h3>Four storefronts</h3><p>Shopify stores on a storefront system I built, each with its own look.</p></div>
+                            <div class="stores">
+                                <div class="store">
+                                    <div class="win">
+                                        <div class="bar"><span class="lights"><i></i><i></i><i></i></span><span class="url">casaforma.store</span><span></span></div>
+                                        <div class="frame"><img class="shot" src="/img/casaforma-800.webp" width="800" height="481" alt="Casa Forma home page" loading="lazy" /></div>
+                                    </div>
+                                    <b>Casa Forma</b><span>Vases, decor and desk pieces</span>
+                                </div>
+                                <div class="store">
+                                    <div class="win">
+                                        <div class="bar"><span class="lights"><i></i><i></i><i></i></span><span class="url">Bhagwan Bazaar</span><span></span></div>
+                                        <div class="frame"><img class="shot" src="/img/bhagwan-bazaar-800.webp" width="800" height="481" alt="Bhagwan Bazaar home page" loading="lazy" /></div>
+                                    </div>
+                                    <b>Bhagwan Bazaar</b><span>Forms, models and festival objects</span>
+                                </div>
+                                <div class="store">
+                                    <div class="win">
+                                        <div class="bar"><span class="lights"><i></i><i></i><i></i></span><span class="url">Parva</span><span></span></div>
+                                        <div class="frame"><img class="shot" src="/img/parva-800.webp" width="800" height="481" alt="Parva: stone temple steps in low light" loading="lazy" /></div>
+                                    </div>
+                                    <b>Parva</b><span>Devotional art objects</span>
+                                </div>
+                                <div class="store">
+                                    <div class="win">
+                                        <div class="bar"><span class="lights"><i></i><i></i><i></i></span><span class="url">The Automotive Archive</span><span></span></div>
+                                        <div class="frame"><img class="shot" src="/img/automotive-800.webp" width="800" height="481" alt="The Automotive Archive: a covered car in an old workshop" loading="lazy" /></div>
+                                    </div>
+                                    <b>The Automotive Archive</b><span>A cinematic scroll through car history</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!--writing:start-->
+            <section class="sec" id="writing" aria-labelledby="writing-h">
+                <div class="wrap">
+                    <p class="eyebrow rv">Writing</p>
+                    <h2 class="h2 split" id="writing-h">Notes from building</h2>
+                    <p class="sub rv">What we're making at Opus Aether and what I'm learning on the way. When we post on the company blog, it shows up here too.</p>
+                    <ul class="posts">
+                        <!--posts-->
+                    </ul>
+                    <p class="feed rv">
+                        <a href="/feed.xml">Follow by RSS</a><span aria-hidden="true"> · </span><a href="https://opusaether.com/blog">All posts on opusaether.com/blog <span aria-hidden="true">↗</span></a>
+                    </p>
+                </div>
+            </section>
+            <!--writing:end-->
+
+            <section class="sec" id="journey" aria-labelledby="journey-h">
+                <div class="wrap">
+                    <p class="eyebrow rv">Journey</p>
+                    <h2 class="h2 split" id="journey-h">Before all this</h2>
+                    <div class="rows">
+                        <div class="row">
+                            <span class="when rv">Jul 2022 to Apr 2026</span>
+                            <div>
+                                <h3 class="rv">Playment, now TELUS Digital</h3>
+                                <p class="role rv">Intern to Full Stack Developer 2</p>
+                                <p class="t rv">
+                                    Almost four years on GT Studio, Playment's platform for labelling AI training data. I joined as an intern and left as Full Stack Developer 2. It's
+                                    where I learned how AI gets built from real-world data.
+                                </p>
+                            </div>
+                        </div>
+                        <div class="row">
+                            <span class="when rv">2018 to 2023</span>
+                            <div>
+                                <h3 class="rv">BITS Pilani, Goa</h3>
+                                <p class="role rv">M.Sc. Biological Sciences and B.E. Electronics and Communication</p>
+                                <p class="t rv">A five-year dual degree in biology and electronics.</p>
+                                <div class="rover rise">
+                                    <p class="eyebrow kr">Project Kratos · our Mars rover team</p>
+                                    <h3>Three and a half years on a Mars rover</h3>
+                                    <p class="t">
+                                        I spent three and a half years on Project Kratos and led the whole team in my final year. My job was to get the mechanical, electrical, software
+                                        and life-detection groups to build one rover that worked as a whole. I also raised our funding and ran the team.
+                                    </p>
+                                    <div class="rmedia">
+                                        <figure class="photo" data-gallery>
+                                            <div class="ph">
+                                                <div class="drift">
+                                                    <img
+                                                        class="shot"
+                                                        src="/img/kratos-urc-800.webp"
+                                                        width="799"
+                                                        height="554"
+                                                        alt="Our team with the rover and India's flag at URC 2022, in the desert in Utah"
+                                                        loading="lazy"
+                                                    />
+                                                </div>
+                                            </div>
+                                            <figcaption class="pcap">
+                                                <span class="ctext" aria-live="polite">Our team with the rover and India's flag at URC 2022, in the desert in Utah</span>
+                                                <div class="pthumbs" role="group" aria-label="Photos of Project Kratos">
+                                                    <button class="th" type="button" aria-pressed="true" data-src="/img/kratos-urc-800.webp" data-alt="Our team with the rover and India's flag at URC 2022, in the desert in Utah">
+                                                        <img src="/img/kratos-urc-th.webp" alt="" width="160" height="110" loading="lazy" /><span class="sr">URC 2022 in Utah</span>
+                                                    </button>
+                                                    <button class="th" type="button" aria-pressed="false" data-src="/img/kratos-campus-1200.webp" data-alt="The whole team on the steps at BITS Goa, with one of our early rovers">
+                                                        <img src="/img/kratos-campus-th.webp" alt="" width="160" height="106" loading="lazy" /><span class="sr">The team at BITS Goa</span>
+                                                    </button>
+                                                    <button class="th" type="button" aria-pressed="false" data-src="/img/kratos-arc-1200.webp" data-alt="Our rover working an equipment panel at the Anatolian Rover Challenge 2022 in Istanbul">
+                                                        <img src="/img/kratos-arc-th.webp" alt="" width="160" height="106" loading="lazy" /><span class="sr">ARC 2022 in Istanbul</span>
+                                                    </button>
+                                                </div>
+                                            </figcaption>
+                                        </figure>
+                                        <div>
+                                            <a class="vid" href="https://www.youtube.com/watch?v=Ok03ddqfSL4" data-yt="Ok03ddqfSL4">
+                                                <img src="/img/urc2022-640.webp" width="640" height="360" alt="" loading="lazy" />
+                                                <span class="play"><i><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z" fill="currentColor" /></svg></i>Watch our URC 2022 video</span>
+                                            </a>
+                                            <p class="vid-cap">Our review video for URC 2022, on YouTube</p>
+                                            <ul class="wins">
+                                                <li><b>URC 2022 · Utah, USA</b>The best-scoring Indian team</li>
+                                                <!--irc:start--><li><b>IRC 2023</b>4th in the world, and the Excellence Award</li><!--irc:end-->
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="minor">
+                                    <div class="rv">
+                                        <b>iGEM 2020</b>
+                                        <p>Part of the first BITS Pilani team at iGEM. Our project, SugarGain, won a Gold medal, Best Software and Best Composite Part.</p>
+                                        <a class="ext" href="https://2020.igem.org/Team:BITSPilani-Goa_India">Our team's iGEM wiki<span aria-hidden="true"> ↗</span></a>
+                                    </div>
+                                    <div class="rv">
+                                        <b>IEEE paper, 2020</b>
+                                        <p>A way to log people in using their brain signals (EEG), from my work at the Cognitive Neuroscience Lab at BITS Goa.</p>
+                                        <a class="ext" href="https://ieeexplore.ieee.org/document/9240525"
+                                            ><cite>Motor Imagery Based Multimodal Biometric User Authentication System Using EEG</cite>, on IEEE Xplore<span aria-hidden="true"> ↗</span></a
+                                        >
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="find" id="find" aria-labelledby="find-h">
+                <div class="wrap">
+                    <div class="find-in">
+                        <div>
+                            <h2 class="big split" id="find-h">Find me</h2>
+                            <p class="sub rv">I post our builds as they happen, the misses as well as the finished things.</p>
+                        </div>
+                        <ul class="links">
+                            <li>
+                                <a href="https://x.com/{{x}}" rel="me"><svg width="20" height="20" aria-hidden="true"><use href="#i-x" /></svg><b>X</b><span>@{{x}} <em>· builds and notes</em></span><span class="arrow" aria-hidden="true">↗</span></a>
+                            </li>
+                            <!--ig:start--><li>
+                                <a href="https://www.instagram.com/{{ig}}/" rel="me"><svg width="21" height="21" aria-hidden="true"><use href="#i-ig" /></svg><b>Instagram</b><span>@{{ig}} <em>· the films</em></span><span class="arrow" aria-hidden="true">↗</span></a>
+                            </li><!--ig:end-->
+                            <li>
+                                <a href="https://www.linkedin.com/in/ithihasmadala" rel="me"><svg width="20" height="20" aria-hidden="true"><use href="#i-in" /></svg><b>LinkedIn</b><span>ithihasmadala</span><span class="arrow" aria-hidden="true">↗</span></a>
+                            </li>
+                            <li>
+                                <a href="https://github.com/ithihasmadala" rel="me"><svg width="21" height="21" aria-hidden="true"><use href="#i-gh" /></svg><b>GitHub</b><span>ithihasmadala</span><span class="arrow" aria-hidden="true">↗</span></a>
+                            </li>
+                            <li>
+                                <a href="https://www.fiverr.com/ithihaaas" rel="me"><svg width="21" height="21" aria-hidden="true"><use href="#i-bag" /></svg><b>Fiverr</b><span>ithihaaas <em>· for a client build</em></span><span class="arrow" aria-hidden="true">↗</span></a>
+                            </li>
+                        </ul>
+                    </div>
+                    <footer class="foot"><span>© 2026 Ithihas Madala · Bengaluru</span><span>The shape at the top is drawn with Three.js</span></footer>
+                </div>
+            </section>
+        </main>
+        <script type="module" src="/src/main.ts"></script>
+    </body>
+</html>

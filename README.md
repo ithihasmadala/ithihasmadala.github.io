@@ -1,113 +1,63 @@
-# Personal Website
+# ithihasmadala.github.io
 
-This is my personal website built with Next.js and TypeScript. It showcases my projects, resume, skills, bio, games, and blog posts.
-You can clone this repo and use it as a template for your own personal website.
+My personal site: https://ithihasmadala.github.io
 
-## Technologies Used
+One page: what I do now as CEO of Opus Aether Industries, what I did as CTO of Aether Wealth, other things I've
+built, my writing, and the journey before. The shape beside my name is a live Three.js particle field, built on
+the GetLayers Particle Forms engine (`src/field/`). Scrolling is smoothed with Lenis, and the scroll effects run on
+GSAP ScrollTrigger (`src/main.ts`).
 
--   [Next.js](https://nextjs.org/) - React framework for production
--   [TypeScript](https://www.typescriptlang.org/) - Typed superset of JavaScript
--   [React](https://reactjs.org/) - JavaScript library for building user interfaces
--   [Ant Design](https://ant.design/) - UI component library
--   [Framer Motion](https://www.framer.com/motion/) - Animation library for React
--   [Three.js](https://threejs.org/) - 3D graphics library for JavaScript
--   [@react-three/fiber](https://github.com/pmndrs/react-three-fiber) - React renderer for Three.js
--   [@react-three/drei](https://github.com/pmndrs/drei) - Useful helpers for react-three-fiber
--   [Konva](https://konvajs.org/) - HTML5 Canvas JavaScript framework
--   [React Konva](https://konvajs.org/docs/react/) - React binding for Konva
--   [next-seo](https://github.com/garmeeh/next-seo) - SEO management for Next.js
--   [ESLint](https://eslint.org/) - Linting utility for JavaScript and TypeScript
--   [Prettier](https://prettier.io/) - Code formatter
--   [pnpm](https://pnpm.io/) - Fast, disk space efficient package manager
--   [GitHub Actions](https://github.com/features/actions) - CI/CD platform
--   [GitHub Pages](https://pages.github.com/) - Hosting platform
-
-## Prerequisites
-
-Before you begin, ensure you have the following installed on your local machine:
-
--   [Node.js](https://nodejs.org/) (v14.0.0 or later)
--   [pnpm](https://pnpm.io/) (v6.0.0 or later)
-
-## Installation
-
-1. Clone the repository:
-
-    ```bash
-    git clone https://github.com/ithihasmadala/ithihasmadala.github.io.git
-    cd ithihasmadala.github.io
-    ```
-
-2. Install the dependencies:
-    ```bash
-    pnpm install
-    ```
-
-## Getting Started
-
-To run the development server:
+## Run it
 
 ```bash
-pnpm dev
+pnpm install
+pnpm dev        # http://localhost:4200
+pnpm build      # static site in out/
+pnpm preview    # serve out/ on http://localhost:4201
 ```
 
-Open [http://localhost:420](http://localhost:420) with your browser to see the result.
+Pushing to `main` builds the site and publishes `out/` to the `gh-pages` branch, which GitHub Pages serves
+(`.github/workflows/deploy.yml`). The workflow also runs every morning at 06:00 IST, so new posts on the Opus Aether
+blog reach the Writing list without a push.
 
-## Available Scripts
+## Writing
 
-In the project directory, you can run:
+The Writing list is made when the site builds (`build/site.ts`):
 
--   `pnpm dev` - Runs the app in development mode on port 420
--   `pnpm build` - Builds the app for production
--   `pnpm start` - Runs the built app in production mode on port 420
--   `pnpm lint` - Runs the linter to check for code style issues
+- **The Opus Aether blog:** the build reads https://opusaether.com/blog/feed.xml and lists each post with its
+  author, linking back to opusaether.com. If the feed can't be read, the build carries on without it.
+- **My own posts:** a Markdown file per post in `posts/`, named `posts/<slug>.md`, with a front matter:
 
-## Project Structure
+  ```markdown
+  ---
+  title: The title
+  date: 2026-12-01
+  summary: One line for the list, the feed and link previews.
+  kind: Build note
+  ---
 
--   `app/` - Contains the main application code (Next.js App Router)
-    -   `components/` - Reusable React components
-    -   `layout.tsx` - Root layout component
-    -   `page.tsx` - Home page component
--   `public/` - Static assets
+  The post, in Markdown.
+  ```
 
-## Deployment to GitHub Pages
+  Each gets a page at `/writing/<slug>/`. Add `draft: true` to keep one out. Run `pnpm build && pnpm preview` to
+  see the pages.
 
-This project is set up for automatic deployment to GitHub Pages using GitHub Actions. Here's how it works:
+The section and its nav link only appear when there is at least one post. Everything goes into `/feed.xml`.
+To preview with a local copy of the company feed: `FEED_URL=path/to/feed.xml pnpm dev`.
 
-1. Push your changes to the `main` branch.
-2. GitHub Actions will automatically build and deploy your site.
-3. Your site will be available at `https://ithihasmadala.github.io/`
+## Settings
 
-To set this up for your own repository:
+`build/site.ts` holds the handles (X, Instagram), how many posts the home page lists, and whether the IRC 2023
+result shows. An empty Instagram handle hides every Instagram link.
 
-1. Go to your repository settings on GitHub.
-2. Navigate to the "Pages" section.
-3. Ensure that the "Source" is set to "Deploy from a branch" and the branch is set to `main`.
-4. Save your changes.
+## Accessibility and speed
 
-Now, every time you push to `main`, your site will be automatically deployed.
+- `prefers-reduced-motion` turns off the smooth scroll, the reveals and the live shape (a still takes its place).
+- Phones and low-memory devices get a lighter shape. It only draws while it's on screen.
+- The particle engine loads after the page, as its own chunk.
+- Light and dark: the page opens in the visitor's saved choice, else their system's, set in `<head>` before the first
+  paint. The switch in the header remembers the choice (`localStorage`).
+- The stylesheet is linked from `index.html`, so the page never paints unstyled. With motion on, a short loader
+  covers the first moments (2.2s at most before it lifts); with reduced motion there is none.
 
-## Contributing
-
-Contributions are welcome! Please feel free to submit a Pull Request.
-
-## License
-
-This project is open source and available under the [MIT License](LICENSE).
-
-## Learn More
-
-To learn more about the technologies used in this project, check out the following resources:
-
--   [Next.js Documentation](https://nextjs.org/docs)
--   [TypeScript Documentation](https://www.typescriptlang.org/docs/)
--   [Ant Design Documentation](https://ant.design/docs/react/introduce)
--   [Framer Motion Documentation](https://www.framer.com/motion/)
--   [Three.js Documentation](https://threejs.org/docs/)
--   [Konva Documentation](https://konvajs.org/docs/)
--   [next-seo Documentation](https://github.com/garmeeh/next-seo#readme)
-
-## Contact
-
-If you have any questions or feedback, please reach out to [helloithihas@gmail.com](mailto:helloithihas@gmail.com).
-
+Fonts are Inter and Space Grotesk (SIL Open Font License, in `public/fonts/`).
