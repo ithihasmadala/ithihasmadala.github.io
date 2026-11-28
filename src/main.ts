@@ -377,25 +377,11 @@ function videos() {
 }
 
 /* ---------- the shape: the GetLayers particle engine, live in its tile ---------- */
-const FORMS = [
-    {kind: 'attractor', seed: 0, a: '#25b8ff', b: '#b04dff', name: 'Attractor'},
-    {kind: 'coral', seed: 3, a: '#2f6bff', b: '#8dd8ff', name: 'Coral'},
-    {kind: 'portal', seed: 2, a: '#8f5bff', b: '#69beff', name: 'Portal'},
-    {kind: 'tornado', seed: 5, a: '#ff1f4a', b: '#ffb03d', name: 'Tornado'},
-    {kind: 'nebula', seed: 7, a: '#4c97ff', b: '#b04dff', name: 'Nebula'},
-    {kind: 'magneto', seed: 1, a: '#ff4a1c', b: '#ffd2a1', name: 'Magnetosphere'}
-]
-function hexLerp(a: string, b: string, t: number) {
-    const pa = parseInt(a.slice(1), 16)
-    const pb = parseInt(b.slice(1), 16)
-    const ch = (s: number) => Math.round(((pa >> s) & 255) + (((pb >> s) & 255) - ((pa >> s) & 255)) * t)
-    return `#${((1 << 24) | (ch(16) << 16) | (ch(8) << 8) | ch(0)).toString(16).slice(1)}`
-}
+/** The one shape the tile draws, and its two colours. */
+const FORM = {kind: 'attractor', seed: 0, a: '#25b8ff', b: '#b04dff'}
 async function shape() {
     const orb = document.getElementById('orb')
     const canvas = document.getElementById('shape') as HTMLCanvasElement | null
-    const cap = document.getElementById('shape-cap')
-    const nextBtn = document.getElementById('next-shape') as HTMLButtonElement | null
     if (!motion || !orb || !canvas) return // reduced motion keeps the still
     let gl = false
     try {
@@ -415,8 +401,8 @@ async function shape() {
         bloomStrength: 0.75,
         bloomRadius: 0.08,
         bloomThreshold: 0.21,
-        colorA: FORMS[0].a,
-        colorB: FORMS[0].b,
+        colorA: FORM.a,
+        colorB: FORM.b,
         autorotate: false
     }
     const s = new ParticleStudio(canvas, settings)
@@ -454,36 +440,8 @@ async function shape() {
     document.addEventListener('visibilitychange', run)
     run()
 
-    const hint = coarse ? '' : ' · drag to turn it'
-    const caption = (n: number) => {
-        if (cap) cap.textContent = `${FORMS[n].name} · drawn live with Three.js${hint}`
-    }
-    await s.showForm(FORMS[0].kind, FORMS[0].seed, 'gather')
+    await s.showForm(FORM.kind, FORM.seed, 'gather')
     orb.classList.add('live')
-    caption(0)
-    if (!nextBtn) return
-    nextBtn.hidden = false
-    let at = 0
-    const colour = {a: FORMS[0].a, b: FORMS[0].b}
-    nextBtn.addEventListener('click', () => {
-        const from = {...colour}
-        at = (at + 1) % FORMS.length
-        const f = FORMS[at]
-        void s.showForm(f.kind, f.seed, 'morph')
-        caption(at)
-        const mix = {t: 0}
-        gsap.to(mix, {
-            t: 1,
-            duration: 1.6,
-            ease: 'power2.inOut',
-            overwrite: true,
-            onUpdate: () => {
-                colour.a = hexLerp(from.a, f.a, mix.t)
-                colour.b = hexLerp(from.b, f.b, mix.t)
-                s.setColors(colour.a, colour.b)
-            }
-        })
-    })
 }
 
 /* ---------- the loader: counts while the fonts and the first picture arrive, then lifts like a curtain ---------- */

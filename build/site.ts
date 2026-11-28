@@ -184,6 +184,14 @@ ${p.html ?? ''}
 `
 }
 
+/** Every link that leaves the site opens in a new tab, so the visitor keeps this page (noopener keeps it safe). */
+const newTab = (html: string) =>
+    html.replace(/<a\b([^>]*\bhref="https?:\/\/[^"]*"[^>]*)>/g, (tag: string, attrs: string) => {
+        if (/\btarget=/.test(attrs)) return tag
+        const rel = /\brel="/.test(attrs) ? attrs.replace(/\brel="([^"]*)"/, 'rel="$1 noopener"') : `${attrs} rel="noopener"`
+        return `<a${rel} target="_blank">`
+    })
+
 /** Keep a marked block's contents (and drop its markers), or drop the block. */
 const block = (html: string, name: string, keep: boolean) =>
     html.replace(new RegExp(`<!--${name}:start-->([\\s\\S]*?)<!--${name}:end-->`, 'g'), (_, inner: string) => (keep ? inner : ''))
@@ -210,11 +218,13 @@ export function personalSite(): Plugin {
                 html = block(html, 'ig', !!SITE.instagram)
                 html = block(html, 'irc', SITE.ircConfirmed)
                 html = block(html, 'writing', posts.length > 0)
-                return html
-                    .replace('<!--posts-->', posts.slice(0, SITE.listed).map(listItem).join('\n'))
-                    .replace('{{same_as}}', sameAs.map((u) => JSON.stringify(u)).join(', '))
-                    .replace(/\{\{x\}\}/g, SITE.x)
-                    .replace(/\{\{ig\}\}/g, SITE.instagram)
+                return newTab(
+                    html
+                        .replace('<!--posts-->', posts.slice(0, SITE.listed).map(listItem).join('\n'))
+                        .replace('{{same_as}}', sameAs.map((u) => JSON.stringify(u)).join(', '))
+                        .replace(/\{\{x\}\}/g, SITE.x)
+                        .replace(/\{\{ig\}\}/g, SITE.instagram)
+                )
             }
         },
         generateBundle(this: Rollup.PluginContext, _options: unknown, bundle: Rollup.OutputBundle) {

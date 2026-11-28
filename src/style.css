@@ -381,33 +381,6 @@ button {
 .orb.live img {
     opacity: 0;
 }
-.orb-cap {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    gap: 16px;
-    min-height: 28px;
-    margin: 12px 0 0;
-    font-size: 13px;
-    color: var(--faint);
-}
-.next-shape {
-    display: inline-flex;
-    gap: 6px;
-    padding: 4px 0;
-    border: 0;
-    background: none;
-    font-weight: 600;
-    color: var(--ink2);
-    cursor: pointer;
-}
-.next-shape span {
-    transition: transform 0.5s var(--ease);
-}
-.next-shape:hover span {
-    transform: translateX(3px);
-}
-
 /* ---------- sections ---------- */
 .sec {
     padding: 120px 0 0;
