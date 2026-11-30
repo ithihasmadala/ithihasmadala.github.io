@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <channel>
+    <title>Ithihas Madala: writing</title>
+    <link>https://ithihasmadala.github.io/</link>
+    <atom:link href="https://ithihasmadala.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <description>Notes from building Opus Aether Industries, with the company blog's posts.</description>
+    <language>en-IN</language>
+    <item>
+      <title>Printing a robot pet’s base: 41 heat-set inserts</title>
+      <link>https://opusaether.com/blog/build-notes/printing-a-robot-pets-base</link>
+      <guid isPermaLink="true">https://opusaether.com/blog/build-notes/printing-a-robot-pets-base</guid>
+      <pubDate>Thu, 26 Nov 2026 18:30:00 GMT</pubDate>
+      <dc:creator>Ithihas Madala</dc:creator>
+      <category>Build notes</category>
+      <description>How we printed the base of a home robot in development: PETG and PLA parts, the hole we cut for each M3 heat-set insert, and the wiring we got wrong.</description>
+    </item>
+    <item>
+      <title>FDM, resin, SLS or MJF: which way to 3D print your part?</title>
+      <link>https://opusaether.com/blog/guides/fdm-resin-sls-or-mjf</link>
+      <guid isPermaLink="true">https://opusaether.com/blog/guides/fdm-resin-sls-or-mjf</guid>
+      <pubDate>Tue, 17 Nov 2026 18:30:00 GMT</pubDate>
+      <dc:creator>Jeevan V</dc:creator>
+      <category>Buying guides</category>
+      <description>Which 3D printing process suits your part: FDM, resin, SLS and MJF compared on size, detail, accuracy, materials and what each is less suited to.</description>
+    </item>
+    <item>
+      <title>Design rules for 3D printing: walls, holes and clearances</title>
+      <link>https://opusaether.com/blog/guides/design-rules-walls-holes-clearances</link>
+      <guid isPermaLink="true">https://opusaether.com/blog/guides/design-rules-walls-holes-clearances</guid>
+      <pubDate>Tue, 17 Nov 2026 18:30:00 GMT</pubDate>
+      <dc:creator>Jeevan V</dc:creator>
+      <category>Buying guides</category>
+      <description>The thinnest wall, the smallest hole and the gaps for parts that fit or move, for FDM, resin, SLS and MJF in one table, with supports and hollow parts.</description>
+    </item>
+    <item>
+      <title>November 2026: MJF, the quote form and one address</title>
+      <link>https://opusaether.com/blog/changelog/november-2026</link>
+      <guid isPermaLink="true">https://opusaether.com/blog/changelog/november-2026</guid>
+      <pubDate>Tue, 17 Nov 2026 18:30:00 GMT</pubDate>
+      <dc:creator>Ithihas Madala</dc:creator>
+      <category>Changelog</category>
+      <description>What changed in November 2026: MJF as a fourth way to print, a quote form for files and photos, one address for everything, a new menu and this blog.</description>
+    </item>
+  </channel>
+</rss>
